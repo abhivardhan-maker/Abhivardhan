@@ -1,2 +1,2 @@
-# Abhivardhan
-This is my first Repository.
+# Abhivardhan-demo
+This is my first Git Repository.
